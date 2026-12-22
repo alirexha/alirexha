@@ -1,4 +1,4 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.png">
-  <img src="assets/banner.webp" width="100%" alt="alirexha. Dentist.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="alirexha. Roots by day, ports by night.">
 </picture>
